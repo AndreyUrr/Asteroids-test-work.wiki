@@ -4,6 +4,7 @@
 3) поворот влево
 4) поворот вправо
 
+
 ![Gaimg UI](https://disk.yandex.ru/i/0-zwdOXLH1DsNg)
 
 
